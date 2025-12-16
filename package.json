@@ -1,0 +1,29 @@
+{
+  "name": "jenkins-test",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/test.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1",
+    "request": "^2.88.2"
+  },
+  "description": "",
+  "main": "server.js",
+  "directories": {
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Squirrel-Sheregesh/test-jenkins-pipeline.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Squirrel-Sheregesh/test-jenkins-pipeline/issues"
+  },
+  "homepage": "https://github.com/Squirrel-Sheregesh/test-jenkins-pipeline#readme"
+}
